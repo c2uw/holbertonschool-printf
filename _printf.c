@@ -34,6 +34,9 @@ int print_conv(char spec, va_list args)
 		while (*s)
 			n += _putchar(*s++);
 		return (n);
+	case 'd':
+	case 'i':
+		return (print_number(va_arg(args, int)));
 	case '%':
 		return (_putchar('%'));
 	default:
